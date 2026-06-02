@@ -1,0 +1,10 @@
+ultralytics==8.2.18
+supervision==0.20.0
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+shapely==2.0.4
+redis[hiredis]==5.0.4
+pydantic==2.7.1
+tqdm==4.66.4
+requests==2.31.0
+python-dotenv==1.0.1

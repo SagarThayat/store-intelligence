@@ -1,0 +1,351 @@
+{
+  "store_id": "ST1008",
+  "store_name": "Brigade Road - Purplle",
+  "city": "Bangalore",
+  "address": "Brigade Road, Bangalore",
+  "open_hours": {
+    "open": "10:00",
+    "close": "22:00"
+  },
+  "staff_uniform_hsv": [
+    {
+      "lo": [
+        100,
+        80,
+        50
+      ],
+      "hi": [
+        130,
+        255,
+        255
+      ]
+    },
+    {
+      "lo": [
+        0,
+        0,
+        180
+      ],
+      "hi": [
+        180,
+        30,
+        255
+      ]
+    },
+    {
+      "lo": [
+        0,
+        0,
+        0
+      ],
+      "hi": [
+        180,
+        60,
+        50
+      ]
+    }
+  ],
+  "cameras": [
+    {
+      "camera_id": "CAM_1",
+      "file": "CAM 1.mp4",
+      "type": "floor",
+      "description": "Skincare wall — left side",
+      "entry_line_y": null,
+      "zones": [
+        {
+          "zone_id": "SKINCARE_WALL",
+          "sku_zone": "SKINCARE",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1920,
+              0
+            ],
+            [
+              1920,
+              500
+            ],
+            [
+              0,
+              500
+            ]
+          ]
+        },
+        {
+          "zone_id": "FRAGRANCE",
+          "sku_zone": "FRAGRANCE",
+          "polygon": [
+            [
+              0,
+              500
+            ],
+            [
+              500,
+              500
+            ],
+            [
+              500,
+              1080
+            ],
+            [
+              0,
+              1080
+            ]
+          ]
+        },
+        {
+          "zone_id": "FOH_LEFT",
+          "sku_zone": "FOH",
+          "polygon": [
+            [
+              500,
+              500
+            ],
+            [
+              1920,
+              500
+            ],
+            [
+              1920,
+              1080
+            ],
+            [
+              500,
+              1080
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "camera_id": "CAM_2",
+      "file": "CAM 2.mp4",
+      "type": "floor",
+      "description": "Main floor — makeup and haircare wall",
+      "entry_line_y": null,
+      "zones": [
+        {
+          "zone_id": "HAIRCARE_WALL",
+          "sku_zone": "HAIRCARE",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              700,
+              0
+            ],
+            [
+              700,
+              400
+            ],
+            [
+              0,
+              400
+            ]
+          ]
+        },
+        {
+          "zone_id": "MAKEUP_WALL",
+          "sku_zone": "MAKEUP",
+          "polygon": [
+            [
+              700,
+              0
+            ],
+            [
+              1920,
+              0
+            ],
+            [
+              1920,
+              400
+            ],
+            [
+              700,
+              400
+            ]
+          ]
+        },
+        {
+          "zone_id": "FOH_CENTER",
+          "sku_zone": "FOH",
+          "polygon": [
+            [
+              0,
+              400
+            ],
+            [
+              1920,
+              400
+            ],
+            [
+              1920,
+              800
+            ],
+            [
+              0,
+              800
+            ]
+          ]
+        },
+        {
+          "zone_id": "MAKEUP_UNIT",
+          "sku_zone": "MAKEUP",
+          "polygon": [
+            [
+              400,
+              800
+            ],
+            [
+              1200,
+              800
+            ],
+            [
+              1200,
+              1080
+            ],
+            [
+              400,
+              1080
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "camera_id": "CAM_3",
+      "file": "CAM 3.mp4",
+      "type": "entry_exit",
+      "description": "Entry/Exit door camera — glass door visible",
+      "entry_line_y": 350,
+      "zones": [
+        {
+          "zone_id": "ENTRY_ZONE",
+          "sku_zone": "ENTRY",
+          "polygon": [
+            [
+              0,
+              300
+            ],
+            [
+              1920,
+              300
+            ],
+            [
+              1920,
+              700
+            ],
+            [
+              0,
+              700
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "camera_id": "CAM_4",
+      "file": "CAM 4.mp4",
+      "type": "floor_back",
+      "description": "Stock room / back office",
+      "entry_line_y": null,
+      "zones": [
+        {
+          "zone_id": "STOCK_ROOM",
+          "sku_zone": "BACKROOM",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1920,
+              0
+            ],
+            [
+              1920,
+              1080
+            ],
+            [
+              0,
+              1080
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "camera_id": "CAM_5",
+      "file": "CAM 5.mp4",
+      "type": "billing",
+      "description": "Cash counter / billing — POS terminal visible",
+      "entry_line_y": null,
+      "billing_zone": true,
+      "zones": [
+        {
+          "zone_id": "BILLING",
+          "sku_zone": "BILLING",
+          "polygon": [
+            [
+              0,
+              0
+            ],
+            [
+              1920,
+              0
+            ],
+            [
+              1920,
+              1080
+            ],
+            [
+              0,
+              1080
+            ]
+          ]
+        },
+        {
+          "zone_id": "CASH_COUNTER",
+          "sku_zone": "BILLING",
+          "polygon": [
+            [
+              300,
+              150
+            ],
+            [
+              1100,
+              150
+            ],
+            [
+              1100,
+              700
+            ],
+            [
+              300,
+              700
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "zone_display_names": {
+    "ENTRY_ZONE": "Entry / Exit",
+    "SKINCARE_WALL": "Skincare Wall",
+    "FRAGRANCE": "Fragrances",
+    "FOH_LEFT": "Front of House",
+    "HAIRCARE_WALL": "Haircare Wall",
+    "MAKEUP_WALL": "Makeup Wall",
+    "FOH_CENTER": "Front of House",
+    "MAKEUP_UNIT": "Makeup Unit",
+    "STOCK_ROOM": "Back Room",
+    "BILLING": "Billing Queue",
+    "CASH_COUNTER": "Cash Counter"
+  }
+}
